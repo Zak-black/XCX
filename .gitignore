@@ -1,0 +1,9 @@
+.idea/
+cmake-build-*/
+build/
+Drivers/build/
+*.elf
+*.hex
+*.bin
+.DS_Store
+**/.DS_Store
